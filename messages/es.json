@@ -1,0 +1,318 @@
+{
+  "Navbar": {
+    "brand": "FitFlow Local",
+    "home": "Inicio",
+    "classes": "Clases",
+    "tracking": "Seguimiento",
+    "membership": "Membresía",
+    "contact": "Contacto",
+    "bookAClass": "Reservar una Clase"
+  },
+  "Hero": {
+    "titlePart1": "Entrena más inteligente.",
+    "titlePart2": "Mantén la consistencia.",
+    "titlePart3": "Reserva tu próxima clase en segundos.",
+    "description": "Aplicación centrada en miembros para reservas de clases, seguimiento de entrenamientos y flujos de interacción que facilitan la retención. Construida para gimnasios que quieren mantener a sus miembros activos.",
+    "bookAClass": "Reservar una Clase",
+    "viewWorkoutPlan": "Ver Plan de Entrenamiento",
+    "weeklyClasses": "Clases Semanales",
+    "activeMembers": "Miembros Activos",
+    "satisfaction": "Satisfacción",
+    "liveDemo": "Demo en Vivo"
+  },
+  "Features": {
+    "sectionTitle": "Todo lo que necesitas para",
+    "sectionTitleHighlight": "mantenerte en el camino",
+    "sectionDescription": "Características potentes diseñadas para mantener a los miembros comprometidos y hacer que la gestión del gimnasio sea sin esfuerzo.",
+    "classBookings": {
+      "title": "Reservas de Clases",
+      "description": "Reserva tu lugar en segundos. Disponibilidad en tiempo real y confirmaciones instantáneas.",
+      "icon": "📅"
+    },
+    "workoutTracking": {
+      "title": "Seguimiento de Entrenamientos",
+      "description": "Registra series, repeticiones y récords personales. Rastrea tu progreso con hermosas visualizaciones.",
+      "icon": "💪"
+    },
+    "progressDashboard": {
+      "title": "Panel de Progreso",
+      "description": "Ve tu viaje de fitness de un vistazo. Estadísticas semanales, rachas y logros.",
+      "icon": "📊"
+    },
+    "memberEngagement": {
+      "title": "Interacción de Miembros",
+      "description": "Mantente motivado con desafíos, tablas de clasificación y características comunitarias.",
+      "icon": "🎯"
+    },
+    "pushReminders": {
+      "title": "Recordatorios Push",
+      "description": "Nunca pierdas una clase. Notificaciones inteligentes basadas en tu horario y preferencias.",
+      "icon": "🔔"
+    },
+    "trainerNotes": {
+      "title": "Notas del Entrenador",
+      "description": "Obtén retroalimentación personalizada y correcciones de forma de entrenadores certificados.",
+      "icon": "📝"
+    }
+  },
+  "Classes": {
+    "sectionTitle": "Clases",
+    "sectionTitleHighlight": "Destacadas",
+    "sectionDescription": "Únete a clases dirigidas por expertos diseñadas para todos los niveles de fitness. Reserva tu lugar ahora.",
+    "hiitBurn": "HIIT Quema",
+    "strengthFoundations": "Fundamentos de Fuerza",
+    "boxingConditioning": "Acondicionamiento de Boxeo",
+    "mobilityRecovery": "Movilidad y Recuperación",
+    "time": {
+      "hiitBurn": "Lun, Mié, Vie - 6:00 AM",
+      "strengthFoundations": "Mar, Jue - 7:30 AM",
+      "boxingConditioning": "Lun, Mié - 5:30 PM",
+      "mobilityRecovery": "Diario - 8:00 PM"
+    },
+    "coach": {
+      "sarahMitchell": "Sarah Mitchell",
+      "marcusJohnson": "Marcus Johnson",
+      "alexRivera": "Alex Rivera",
+      "emmaChen": "Emma Chen"
+    },
+    "difficulty": {
+      "advanced": "Avanzado",
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "allLevels": "Todos los Niveles"
+    },
+    "duration": {
+      "45min": "45 min",
+      "60min": "60 min",
+      "50min": "50 min",
+      "40min": "40 min"
+    },
+    "category": {
+      "cardio": "Cardio",
+      "strength": "Fuerza",
+      "combat": "Combate",
+      "recovery": "Recuperación"
+    },
+    "availability": "Disponibilidad",
+    "spots": "lugares",
+    "reserveSpot": "Reservar Lugar",
+    "viewFullSchedule": "Ver Horario Completo"
+  },
+  "WorkoutTracking": {
+    "sectionTitle": "Rastrea cada repetición.",
+    "sectionTitleHighlight": "Ve el progreso real.",
+    "description": "Seguimiento completo de entrenamientos que te muestra exactamente cuánto has avanzado. Registra ejercicios, rastrea récords personales y observa cómo crece tu fuerza.",
+    "recentWorkouts": "Entrenamientos Recientes",
+    "logNewWorkout": "Registrar Nuevo Entrenamiento",
+    "exercises": {
+      "benchPress": "Press de Banca",
+      "squats": "Sentadillas",
+      "deadlift": "Peso Muerto"
+    },
+    "stats": {
+      "weeklyWorkouts": {
+        "label": "Entrenamientos Semanales",
+        "change": "+3 desde la semana pasada"
+      },
+      "caloriesBurned": {
+        "label": "Calorías Quemadas",
+        "change": "Esta semana"
+      },
+      "personalRecords": {
+        "label": "Récords Personales",
+        "change": "+2 nuevos récords"
+      },
+      "attendanceStreak": {
+        "label": "Racha de Asistencia",
+        "change": "¡Sigue así!"
+      }
+    },
+    "readyTitle": "¿Listo para comenzar a rastrear?",
+    "readyDescription": "Únete a miles de miembros que están logrando sus objetivos de fitness con información basada en datos.",
+    "startYourJourney": "Comienza tu Viaje",
+    "timeLabels": {
+      "today": "Hoy",
+      "yesterday": "Ayer",
+      "daysAgo": "hace {count} días"
+    }
+  },
+  "Engagement": {
+    "sectionTitle": "Mantén a los miembros",
+    "sectionTitleHighlight": "comprometidos y activos",
+    "sectionDescription": "Herramientas de retención diseñadas para gimnasios. Flujos de interacción automatizados que convierten visitantes primerizos en miembros leales a largo plazo.",
+    "retentionStats": {
+      "memberRetention": {
+        "metric": "Retención de Miembros",
+        "value": "+35%",
+        "period": "Año tras año"
+      },
+      "avgMonthlyVisits": {
+        "metric": "Visitas Mensuales Promedio",
+        "value": "12.4",
+        "period": "Por miembro"
+      },
+      "classAttendance": {
+        "metric": "Asistencia a Clases",
+        "value": "+28%",
+        "period": "Desde el lanzamiento"
+      }
+    },
+    "features": {
+      "automatedReminders": {
+        "title": "Recordatorios Automatizados",
+        "description": "Notificaciones inteligentes que se adaptan a los hábitos y preferencias de los miembros. Reduce las ausencias hasta en un 40%."
+      },
+      "milestoneBadges": {
+        "title": "Insignias de Logros",
+        "description": "Celebra logros con insignias personalizadas. Primer entrenamiento, 100 clases, récords personales y más."
+      },
+      "checkinStreaks": {
+        "title": "Rachas de Registro",
+        "description": "Las rachas gamificadas mantienen motivados a los miembros. Rastrea días consecutivos y recompensa la consistencia."
+      },
+      "personalizedSuggestions": {
+        "title": "Sugerencias Personalizadas",
+        "description": "Recomendaciones de clases impulsadas por IA basadas en historial de asistencia, preferencias y objetivos de fitness."
+      }
+    },
+    "builtForTitle": "Construido para dueños de gimnasios que se preocupan por la retención",
+    "builtForDescription": "Cada característica está diseñada para aumentar el valor de vida del miembro. Desde flujos de incorporación hasta campañas de reactivación, FitFlow Local te ayuda a construir una próspera comunidad fitness.",
+    "builtForFeatures": {
+      "onboarding": "Secuencias de incorporación de 30 días",
+      "winback": "Campañas de recuperación para miembros inactivos",
+      "challenges": "Desafíos y competencias personalizados",
+      "feedback": "Ciclos de retroalimentación de miembros"
+    },
+    "seeHowItWorks": "Ver Cómo Funciona",
+    "sampleFlowTitle": "Flujo de Interacción de Muestra",
+    "flowSteps": {
+      "day1": {
+        "day": "Día 1",
+        "action": "Correo de bienvenida + tour de la app",
+        "status": "enviado"
+      },
+      "day3": {
+        "day": "Día 3",
+        "action": "Recordatorio de primera clase",
+        "status": "enviado"
+      },
+      "day7": {
+        "day": "Día 7",
+        "action": "Logro desbloqueado: Semana 1",
+        "status": "enviado"
+      },
+      "day14": {
+        "day": "Día 14",
+        "action": "Oferta de introducción al entrenador personal",
+        "status": "programado"
+      },
+      "day30": {
+        "day": "Día 30",
+        "action": "Celebración de hito + bono de referido",
+        "status": "programado"
+      }
+    }
+  },
+  "Pricing": {
+    "sectionTitle": "Simple,",
+    "sectionTitleHighlight": "precios transparentes",
+    "sectionDescription": "Elige el plan que se ajuste a tu gimnasio. Todos los planes incluyen una prueba gratuita de 14 días.",
+    "plans": {
+      "starter": {
+        "name": "Inicial",
+        "price": "149",
+        "period": "mes",
+        "description": "Perfecto para estudios pequeños que están comenzando",
+        "cta": "Comenzar Demo Gratis",
+        "features": {
+          "members": "Hasta 100 miembros activos",
+          "booking": "Sistema de reserva de clases",
+          "tracking": "Seguimiento básico de entrenamientos",
+          "email": "Notificaciones por correo electrónico",
+          "mobile": "Acceso a la aplicación móvil",
+          "support": "Soporte de la comunidad"
+        }
+      },
+      "growth": {
+        "name": "Crecimiento",
+        "price": "299",
+        "period": "mes",
+        "description": "Más popular para gimnasios en crecimiento",
+        "badge": "Más Popular",
+        "cta": "Comenzar Demo Gratis",
+        "features": {
+          "members": "Hasta 500 miembros activos",
+          "booking": "Reservas avanzadas y listas de espera",
+          "tracking": "Seguimiento completo de entrenamientos y análisis",
+          "notifications": "Notificaciones push y SMS",
+          "branding": "Marca personalizada",
+          "automation": "Automatización de interacción",
+          "support": "Soporte prioritario",
+          "api": "Acceso API"
+        }
+      },
+      "pro": {
+        "name": "Profesional",
+        "price": "599",
+        "period": "mes",
+        "description": "Para centros de fitness establecidos",
+        "cta": "Comenzar Demo Gratis",
+        "features": {
+          "members": "Miembros ilimitados",
+          "whitelabel": "Solución de marca blanca",
+          "analytics": "Análisis e informes avanzados",
+          "multilocation": "Soporte multi-ubicación",
+          "integrations": "Integraciones personalizadas",
+          "manager": "Gerente de cuenta dedicado",
+          "onboarding": "Flujos de incorporación personalizados",
+          "support": "Soporte telefónico 24/7",
+          "sla": "Garantía SLA"
+        }
+      }
+    },
+    "trialNote": "Todos los planes incluyen prueba gratuita de 14 días. No se requiere tarjeta de crédito.",
+    "customSolution": "¿Necesitas una solución personalizada?",
+    "contactSales": "Contacta a nuestro equipo de ventas"
+  },
+  "Footer": {
+    "brand": "FitFlow Local",
+    "description": "La plataforma de interacción de miembros construida para gimnasios. Mantén a los miembros activos, aumenta la retención y haz crecer tu negocio fitness.",
+    "navigation": {
+      "product": {
+        "title": "Producto",
+        "features": "Características",
+        "pricing": "Precios",
+        "caseStudies": "Casos de Estudio",
+        "demo": "Demo"
+      },
+      "company": {
+        "title": "Compañía",
+        "about": "Acerca de",
+        "blog": "Blog",
+        "careers": "Carreras",
+        "contact": "Contacto"
+      },
+      "resources": {
+        "title": "Recursos",
+        "documentation": "Documentación",
+        "helpCenter": "Centro de Ayuda",
+        "apiReference": "Referencia API",
+        "community": "Comunidad"
+      },
+      "legal": {
+        "title": "Legal",
+        "privacy": "Privacidad",
+        "terms": "Términos",
+        "cookiePolicy": "Política de Cookies",
+        "gdpr": "GDPR"
+      }
+    },
+    "copyright": "© {year} FitFlow Local. Todos los derechos reservados.",
+    "builtWith": "Construido con pasión por las comunidades fitness"
+  },
+  "LanguageSwitcher": {
+    "selectLanguage": "Seleccionar Idioma",
+    "english": "Inglés",
+    "spanish": "Español"
+  }
+}

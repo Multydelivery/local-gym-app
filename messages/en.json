@@ -1,0 +1,318 @@
+{
+  "Navbar": {
+    "brand": "FitFlow Local",
+    "home": "Home",
+    "classes": "Classes",
+    "tracking": "Tracking",
+    "membership": "Membership",
+    "contact": "Contact",
+    "bookAClass": "Book a Class"
+  },
+  "Hero": {
+    "titlePart1": "Train smarter.",
+    "titlePart2": "Stay consistent.",
+    "titlePart3": "Book your next class in seconds.",
+    "description": "Member-focused app for class bookings, workout tracking, and engagement flows that make retention easier. Built for gyms that want to keep members active and coming back.",
+    "bookAClass": "Book a Class",
+    "viewWorkoutPlan": "View Workout Plan",
+    "weeklyClasses": "Weekly Classes",
+    "activeMembers": "Active Members",
+    "satisfaction": "Satisfaction",
+    "liveDemo": "Live Demo"
+  },
+  "Features": {
+    "sectionTitle": "Everything you need to",
+    "sectionTitleHighlight": "stay on track",
+    "sectionDescription": "Powerful features designed to keep members engaged and make gym management effortless.",
+    "classBookings": {
+      "title": "Class Bookings",
+      "description": "Reserve your spot in seconds. Real-time availability and instant confirmations.",
+      "icon": "📅"
+    },
+    "workoutTracking": {
+      "title": "Workout Tracking",
+      "description": "Log sets, reps, and PRs. Track progress over time with beautiful visualizations.",
+      "icon": "💪"
+    },
+    "progressDashboard": {
+      "title": "Progress Dashboard",
+      "description": "See your fitness journey at a glance. Weekly stats, streaks, and achievements.",
+      "icon": "📊"
+    },
+    "memberEngagement": {
+      "title": "Member Engagement",
+      "description": "Stay motivated with challenges, leaderboards, and community features.",
+      "icon": "🎯"
+    },
+    "pushReminders": {
+      "title": "Push Reminders",
+      "description": "Never miss a class. Smart notifications based on your schedule and preferences.",
+      "icon": "🔔"
+    },
+    "trainerNotes": {
+      "title": "Trainer Notes",
+      "description": "Get personalized feedback and form corrections from certified trainers.",
+      "icon": "📝"
+    }
+  },
+  "Classes": {
+    "sectionTitle": "Featured",
+    "sectionTitleHighlight": "Classes",
+    "sectionDescription": "Join expert-led classes designed for every fitness level. Book your spot now.",
+    "hiitBurn": "HIIT Burn",
+    "strengthFoundations": "Strength Foundations",
+    "boxingConditioning": "Boxing Conditioning",
+    "mobilityRecovery": "Mobility & Recovery",
+    "time": {
+      "hiitBurn": "Mon, Wed, Fri - 6:00 AM",
+      "strengthFoundations": "Tue, Thu - 7:30 AM",
+      "boxingConditioning": "Mon, Wed - 5:30 PM",
+      "mobilityRecovery": "Daily - 8:00 PM"
+    },
+    "coach": {
+      "sarahMitchell": "Sarah Mitchell",
+      "marcusJohnson": "Marcus Johnson",
+      "alexRivera": "Alex Rivera",
+      "emmaChen": "Emma Chen"
+    },
+    "difficulty": {
+      "advanced": "Advanced",
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "allLevels": "All Levels"
+    },
+    "duration": {
+      "45min": "45 min",
+      "60min": "60 min",
+      "50min": "50 min",
+      "40min": "40 min"
+    },
+    "category": {
+      "cardio": "Cardio",
+      "strength": "Strength",
+      "combat": "Combat",
+      "recovery": "Recovery"
+    },
+    "availability": "Availability",
+    "spots": "spots",
+    "reserveSpot": "Reserve Spot",
+    "viewFullSchedule": "View Full Schedule"
+  },
+  "WorkoutTracking": {
+    "sectionTitle": "Track every rep.",
+    "sectionTitleHighlight": "See real progress.",
+    "description": "Comprehensive workout tracking that shows you exactly how far you've come. Log exercises, track PRs, and watch your strength grow over time.",
+    "recentWorkouts": "Recent Workouts",
+    "logNewWorkout": "Log New Workout",
+    "exercises": {
+      "benchPress": "Bench Press",
+      "squats": "Squats",
+      "deadlift": "Deadlift"
+    },
+    "stats": {
+      "weeklyWorkouts": {
+        "label": "Weekly Workouts",
+        "change": "+3 from last week"
+      },
+      "caloriesBurned": {
+        "label": "Calories Burned",
+        "change": "This week"
+      },
+      "personalRecords": {
+        "label": "Personal Records",
+        "change": "+2 new PRs"
+      },
+      "attendanceStreak": {
+        "label": "Attendance Streak",
+        "change": "Keep it up!"
+      }
+    },
+    "readyTitle": "Ready to start tracking?",
+    "readyDescription": "Join thousands of members who are achieving their fitness goals with data-driven insights.",
+    "startYourJourney": "Start Your Journey",
+    "timeLabels": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "daysAgo": "{count} days ago"
+    }
+  },
+  "Engagement": {
+    "sectionTitle": "Keep members",
+    "sectionTitleHighlight": "engaged & active",
+    "sectionDescription": "Retention tools designed for gyms. Automated engagement flows that turn first-time visitors into loyal, long-term members.",
+    "retentionStats": {
+      "memberRetention": {
+        "metric": "Member Retention",
+        "value": "+35%",
+        "period": "Year over year"
+      },
+      "avgMonthlyVisits": {
+        "metric": "Avg. Monthly Visits",
+        "value": "12.4",
+        "period": "Per member"
+      },
+      "classAttendance": {
+        "metric": "Class Attendance",
+        "value": "+28%",
+        "period": "Since launch"
+      }
+    },
+    "features": {
+      "automatedReminders": {
+        "title": "Automated Reminders",
+        "description": "Smart notifications that adapt to member habits and preferences. Reduce no-shows by up to 40%."
+      },
+      "milestoneBadges": {
+        "title": "Milestone Badges",
+        "description": "Celebrate achievements with custom badges. First workout, 100 classes, personal records, and more."
+      },
+      "checkinStreaks": {
+        "title": "Check-in Streaks",
+        "description": "Gamified streaks keep members motivated. Track consecutive days and reward consistency."
+      },
+      "personalizedSuggestions": {
+        "title": "Personalized Suggestions",
+        "description": "AI-powered class recommendations based on attendance history, preferences, and fitness goals."
+      }
+    },
+    "builtForTitle": "Built for gym owners who care about retention",
+    "builtForDescription": "Every feature is designed to increase member lifetime value. From onboarding flows to re-engagement campaigns, FitFlow Local helps you build a thriving fitness community.",
+    "builtForFeatures": {
+      "onboarding": "30-day onboarding sequences",
+      "winback": "Win-back campaigns for inactive members",
+      "challenges": "Custom challenges and competitions",
+      "feedback": "Member feedback loops"
+    },
+    "seeHowItWorks": "See How It Works",
+    "sampleFlowTitle": "Sample Engagement Flow",
+    "flowSteps": {
+      "day1": {
+        "day": "Day 1",
+        "action": "Welcome email + app tour",
+        "status": "sent"
+      },
+      "day3": {
+        "day": "Day 3",
+        "action": "First class reminder",
+        "status": "sent"
+      },
+      "day7": {
+        "day": "Day 7",
+        "action": "Achievement unlocked: Week 1",
+        "status": "sent"
+      },
+      "day14": {
+        "day": "Day 14",
+        "action": "Personal trainer intro offer",
+        "status": "scheduled"
+      },
+      "day30": {
+        "day": "Day 30",
+        "action": "Milestone celebration + referral bonus",
+        "status": "scheduled"
+      }
+    }
+  },
+  "Pricing": {
+    "sectionTitle": "Simple,",
+    "sectionTitleHighlight": "transparent pricing",
+    "sectionDescription": "Choose the plan that fits your gym. All plans include a 14-day free trial.",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "149",
+        "period": "month",
+        "description": "Perfect for small studios getting started",
+        "cta": "Start Free Demo",
+        "features": {
+          "members": "Up to 100 active members",
+          "booking": "Class booking system",
+          "tracking": "Basic workout tracking",
+          "email": "Email notifications",
+          "mobile": "Mobile app access",
+          "support": "Community support"
+        }
+      },
+      "growth": {
+        "name": "Growth",
+        "price": "299",
+        "period": "month",
+        "description": "Most popular for growing gyms",
+        "badge": "Most Popular",
+        "cta": "Start Free Demo",
+        "features": {
+          "members": "Up to 500 active members",
+          "booking": "Advanced booking & waitlists",
+          "tracking": "Full workout tracking & analytics",
+          "notifications": "Push notifications & SMS",
+          "branding": "Custom branding",
+          "automation": "Engagement automation",
+          "support": "Priority support",
+          "api": "API access"
+        }
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "599",
+        "period": "month",
+        "description": "For established fitness centers",
+        "cta": "Start Free Demo",
+        "features": {
+          "members": "Unlimited members",
+          "whitelabel": "White-label solution",
+          "analytics": "Advanced analytics & reports",
+          "multilocation": "Multi-location support",
+          "integrations": "Custom integrations",
+          "manager": "Dedicated account manager",
+          "onboarding": "Custom onboarding flows",
+          "support": "24/7 phone support",
+          "sla": "SLA guarantee"
+        }
+      }
+    },
+    "trialNote": "All plans include 14-day free trial. No credit card required.",
+    "customSolution": "Need a custom solution?",
+    "contactSales": "Contact our sales team"
+  },
+  "Footer": {
+    "brand": "FitFlow Local",
+    "description": "The member engagement platform built for gyms. Keep members active, boost retention, and grow your fitness business.",
+    "navigation": {
+      "product": {
+        "title": "Product",
+        "features": "Features",
+        "pricing": "Pricing",
+        "caseStudies": "Case Studies",
+        "demo": "Demo"
+      },
+      "company": {
+        "title": "Company",
+        "about": "About",
+        "blog": "Blog",
+        "careers": "Careers",
+        "contact": "Contact"
+      },
+      "resources": {
+        "title": "Resources",
+        "documentation": "Documentation",
+        "helpCenter": "Help Center",
+        "apiReference": "API Reference",
+        "community": "Community"
+      },
+      "legal": {
+        "title": "Legal",
+        "privacy": "Privacy",
+        "terms": "Terms",
+        "cookiePolicy": "Cookie Policy",
+        "gdpr": "GDPR"
+      }
+    },
+    "copyright": "© {year} FitFlow Local. All rights reserved.",
+    "builtWith": "Built with passion for fitness communities"
+  },
+  "LanguageSwitcher": {
+    "selectLanguage": "Select Language",
+    "english": "English",
+    "spanish": "Spanish"
+  }
+}
